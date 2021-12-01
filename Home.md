@@ -1,5 +1,6 @@
 
-<img align="left" src="https://github.com/Atlan160/Easy-Astrometry/blob/master/Easy-Astrometry/_images/Logo.png">
+<img align="center" src="https://github.com/Atlan160/Easy-Astrometry/blob/master/Easy-Astrometry/_images/Logo.png">
+
 Welcome to the Easy-Astrometry wiki!
 
 
