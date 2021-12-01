@@ -25,4 +25,4 @@ Dont worry if you dont get every star detected in every image, this is normal.
 
 ![Testing the parameters](https://github.com/Atlan160/Easy-Astrometry/blob/master/Easy-Astrometry/_images/set_parameters_plot.jpg)
 
-In an extra window your selected image is shown with all detected stars. The stars have an ID which is unique for every star in an image. The image is inverted for better visibility. This means stars appear as dark spots and the background is white. You can zoom in with the magnifying glas in the upper control bar.
+In an extra window your selected image is shown with all detected stars. The stars have an ID which is unique for every star in an image. The image is inverted for better visibility. This means stars appear as dark spots and the background is white. You can zoom in with the magnifying glas in the upper control bar. The stars are ordered from lower left to upper right. It can happen that stars do not have the same number in different images, since not every star is detected in every image.
