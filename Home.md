@@ -8,5 +8,5 @@ I want to show you the backgrounds of how to get scientific data and how scienti
 If you would like to participate in this project, dont hestitate and contact me. There will be a lot to do and every help is welcomed.
 No worries, you dont need to be an expert in programming (neither am I) or scientist (well, this I am ;) ).
 
-![](https://github.com/Atlan160/Easy-Astrometry/blob/master/Easy-Astrometry/_images/Logo.jpg)
+![](https://github.com/Atlan160/Easy-Astrometry/blob/master/Easy-Astrometry/_images/Logo.png)
 
