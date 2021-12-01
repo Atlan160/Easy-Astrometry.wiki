@@ -2,6 +2,8 @@ If you have successfully loaded light images, you can test and set parameters fo
 On the left side you see the name of the parameter and on the right side the possibility to change the parameter. The parameters should be set in a way that all stars are detected and no artifacts are wrongly detected.
 You can always hover the mouse over the label and you will see a tooltip explaining the parameter
 
+![Where to find Set Parameters](https://github.com/Atlan160/Easy-Astrometry/blob/master/Easy-Astrometry/_images/set_parameters.jpg)
+
 ### parameter explanation
 1. fwhm in pixel
 Increase for bloated, big stars (e.g. due to bad seeing or defocusing) and decrease the value for sharp and tiny stars. The value 2-6 works very well for most of the images
@@ -20,3 +22,6 @@ If you go too high (>10"), stars that are close to each other may not be correct
 5. image number for test
 With this slider you can choose the image number you want to test the settings at. The images are ordered the way you imported them. Try out different images to make sure most stars are detected in every image.
 Dont worry if you dont get every star detected in every image, this is normal.
+
+![Testing the parameters](https://github.com/Atlan160/Easy-Astrometry/blob/master/Easy-Astrometry/_images/set_parameters_plot.jpg)
+
